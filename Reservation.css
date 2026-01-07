@@ -1,0 +1,111 @@
+/* Reset & defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #faf7f4;
+    color: #3e2c23;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #3e2c23;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 10px 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #5b4535;
+}
+
+/* Active page */
+nav ul li:not(:has(a)) {
+    font-weight: bold;
+    color: #FFD700; /* highlight current page */
+}
+
+/* Main content */
+main {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #3e2c23;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5b4535;
+}
+
+/* Footer */
+footer {
+    background-color: #3e2c23;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+}
+.reservation-photo {
+width:100%;
+max-width: 300px;
+border-radius: 10px;
+margin: 15px auto;
+display: block;
+}

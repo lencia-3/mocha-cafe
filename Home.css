@@ -1,0 +1,140 @@
+/* =========================
+   Global Reset & Defaults
+   ========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #faf7f4;
+    color: #3e2c23;
+    line-height: 1.6;
+}
+
+/* =========================
+   Header Section
+   ========================= */
+header {
+    background-color: #2b1d14;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.logo {
+    width: 80px;
+    height: auto;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+header .tagline {
+    font-style: italic;
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   Navigation Menu
+   ========================= */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 10px 0;
+}
+
+nav ul li {
+    font-weight: bold;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    padding: 6px 12px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #4a3426;
+    color: #FFD700;
+    border-radius: 4px;
+}
+
+nav ul li:not(:has(a)) {
+    color: #FFD700;
+}
+
+/* =========================
+   Main Content
+   ========================= */
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+main h1 {
+    text-align: center;
+    color: #2b1d14;
+    margin-bottom: 15px;
+}
+
+main p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+/* =========================
+   Footer Section
+   ========================= */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    background-color: #2b1d14;
+    color: white;
+}
+.interior-photo {
+  width:100%;
+  max-width:300px;
+  object-fit: cover;
+  border-radius:10px;
+  margin:20px auto;
+  display: block;  
+
+}
+
+/* =========================
+   Responsive Design
+   ========================= */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    .logo {
+        width: 60px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    main {
+        padding: 15px;
+        margin: 20px auto;
+    }
+}
